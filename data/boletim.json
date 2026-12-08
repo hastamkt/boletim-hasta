@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T01:15:30-03:00",
+ "atualizado_em": "2026-12-08T04:16:58-03:00",
  "modo": "automatico",
  "mercado": {
   "data": "2026-12-07",
@@ -3115,17 +3115,13 @@
     "id": "bitcoin",
     "nome": "Bitcoin",
     "unidade": "R$",
-    "valor": 267624.7736,
-    "var_dia": 1.48,
-    "var_mes": -21.01,
-    "var_ano": -46.92,
-    "var_12m": -48.04,
+    "valor": 268839.8075,
+    "var_dia": -0.2,
+    "var_mes": -20.65,
+    "var_ano": -46.68,
+    "var_12m": -47.8,
     "data": "2026-12-07",
     "hist": [
-     [
-      "2026-03-22",
-      402973.6884
-     ],
      [
       "2026-03-23",
       400717.7359
@@ -4159,8 +4155,12 @@
       263718.8539
      ],
      [
+      "2026-12-06",
+      269370.0114
+     ],
+     [
       "2026-12-07",
-      267624.7736
+      268839.8075
      ]
     ]
    },
@@ -4168,11 +4168,11 @@
     "id": "brent",
     "nome": "Petróleo Brent",
     "unidade": "US$",
-    "valor": 89.62,
-    "var_dia": -0.3,
-    "var_mes": -6.31,
-    "var_ano": 47.28,
-    "var_12m": 43.41,
+    "valor": 89.34,
+    "var_dia": -0.61,
+    "var_mes": -6.61,
+    "var_ano": 46.82,
+    "var_12m": 42.97,
     "data": "2026-12-08",
     "hist": [
      [
@@ -5181,7 +5181,7 @@
      ],
      [
       "2026-12-08",
-      89.62
+      89.34
      ]
     ]
    },
@@ -5189,11 +5189,11 @@
     "id": "wti",
     "nome": "Petróleo WTI",
     "unidade": "US$",
-    "valor": 81.26,
-    "var_dia": -0.4,
-    "var_mes": -1.38,
-    "var_ano": 41.52,
-    "var_12m": 38.01,
+    "valor": 81.05,
+    "var_dia": -0.66,
+    "var_mes": -1.64,
+    "var_ano": 41.15,
+    "var_12m": 37.65,
     "data": "2026-12-08",
     "hist": [
      [
@@ -6202,7 +6202,7 @@
      ],
      [
       "2026-12-08",
-      81.26
+      81.05
      ]
     ]
    }
@@ -7997,14 +7997,14 @@
   "media_b1_dez25_mwh": 786,
   "distribuidoras": [
    {
-    "uf": "RJ",
-    "distribuidora": "ENEL RJ",
-    "tarifa": 1.0611
+    "uf": "RS",
+    "distribuidora": "CEEE-D",
+    "tarifa": 1.0043
    },
    {
-    "uf": "PA",
-    "distribuidora": "EQUATORIAL PA",
-    "tarifa": 0.9473
+    "uf": "GO",
+    "distribuidora": "EQUATORIAL GO",
+    "tarifa": 0.9544
    },
    {
     "uf": "RS",
@@ -8012,14 +8012,34 @@
     "tarifa": 0.9446
    },
    {
-    "uf": "PI",
-    "distribuidora": "EQUATORIAL PI",
-    "tarifa": 0.8887
+    "uf": "PA",
+    "distribuidora": "EQUATORIAL PA",
+    "tarifa": 0.9264
    },
    {
-    "uf": "BA",
-    "distribuidora": "COELBA",
-    "tarifa": 0.8777
+    "uf": "MG",
+    "distribuidora": "CEMIG-D",
+    "tarifa": 0.9033
+   },
+   {
+    "uf": "PI",
+    "distribuidora": "EQUATORIAL PI",
+    "tarifa": 0.895
+   },
+   {
+    "uf": "RJ",
+    "distribuidora": "ENEL RJ",
+    "tarifa": 0.8882
+   },
+   {
+    "uf": "RJ",
+    "distribuidora": "LIGHT SESA",
+    "tarifa": 0.8806
+   },
+   {
+    "uf": "AM",
+    "distribuidora": "Âmbar Amazonas",
+    "tarifa": 0.8757
    },
    {
     "uf": "TO",
@@ -8027,39 +8047,14 @@
     "tarifa": 0.871
    },
    {
-    "uf": "DF",
-    "distribuidora": "Neoenergia Brasília",
-    "tarifa": 0.8343
-   },
-   {
-    "uf": "RS",
-    "distribuidora": "CEEE-D",
-    "tarifa": 0.8258
-   },
-   {
-    "uf": "SP",
-    "distribuidora": "EDP SP",
-    "tarifa": 0.8017
-   },
-   {
-    "uf": "MS",
-    "distribuidora": "EMS",
-    "tarifa": 0.7974
-   },
-   {
-    "uf": "GO",
-    "distribuidora": "EQUATORIAL GO",
-    "tarifa": 0.7948
-   },
-   {
     "uf": "SP",
     "distribuidora": "ELETROPAULO",
     "tarifa": 0.7894
    },
    {
-    "uf": "AM",
-    "distribuidora": "Âmbar Amazonas",
-    "tarifa": 0.7625
+    "uf": "MS",
+    "distribuidora": "EMS",
+    "tarifa": 0.7856
    },
    {
     "uf": "MA",
@@ -8067,24 +8062,29 @@
     "tarifa": 0.7622
    },
    {
-    "uf": "MT",
-    "distribuidora": "EMT",
-    "tarifa": 0.7388
+    "uf": "SC",
+    "distribuidora": "CELESC",
+    "tarifa": 0.7598
    },
    {
-    "uf": "MG",
-    "distribuidora": "CEMIG-D",
-    "tarifa": 0.7153
+    "uf": "BA",
+    "distribuidora": "COELBA",
+    "tarifa": 0.7555
+   },
+   {
+    "uf": "MT",
+    "distribuidora": "EMT",
+    "tarifa": 0.7179
+   },
+   {
+    "uf": "PB",
+    "distribuidora": "EPB",
+    "tarifa": 0.7097
    },
    {
     "uf": "AL",
     "distribuidora": "EQUATORIAL AL",
-    "tarifa": 0.7126
-   },
-   {
-    "uf": "RJ",
-    "distribuidora": "LIGHT SESA",
-    "tarifa": 0.6983
+    "tarifa": 0.69
    },
    {
     "uf": "AP",
@@ -8092,14 +8092,19 @@
     "tarifa": 0.6868
    },
    {
+    "uf": "PE",
+    "distribuidora": "Neoenergia PE",
+    "tarifa": 0.6818
+   },
+   {
     "uf": "ES",
     "distribuidora": "EDP ES",
     "tarifa": 0.6743
    },
    {
-    "uf": "PE",
-    "distribuidora": "Neoenergia PE",
-    "tarifa": 0.6709
+    "uf": "RN",
+    "distribuidora": "COSERN",
+    "tarifa": 0.6706
    },
    {
     "uf": "RR",
@@ -8107,14 +8112,14 @@
     "tarifa": 0.67
    },
    {
-    "uf": "RN",
-    "distribuidora": "COSERN",
-    "tarifa": 0.6498
+    "uf": "DF",
+    "distribuidora": "Neoenergia Brasília",
+    "tarifa": 0.6499
    },
    {
-    "uf": "PR",
-    "distribuidora": "COPEL-DIS",
-    "tarifa": 0.6277
+    "uf": "SP",
+    "distribuidora": "EDP SP",
+    "tarifa": 0.6323
    },
    {
     "uf": "SE",
@@ -8122,14 +8127,9 @@
     "tarifa": 0.6194
    },
    {
-    "uf": "PB",
-    "distribuidora": "EPB",
-    "tarifa": 0.586
-   },
-   {
-    "uf": "SC",
-    "distribuidora": "CELESC",
-    "tarifa": 0.5752
+    "uf": "PR",
+    "distribuidora": "COPEL-DIS",
+    "tarifa": 0.6077
    },
    {
     "uf": "CE",
