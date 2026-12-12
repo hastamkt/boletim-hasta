@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T04:37:50-03:00",
+ "atualizado_em": "2026-12-12T08:29:44-03:00",
  "modo": "automatico",
  "mercado": {
   "data": "2026-12-11",
@@ -3119,11 +3119,11 @@
     "id": "bitcoin",
     "nome": "Bitcoin",
     "unidade": "R$",
-    "valor": 274487.7892,
-    "var_dia": 1.27,
-    "var_mes": -20.29,
-    "var_ano": -46.44,
-    "var_12m": -47.35,
+    "valor": 275585.0214,
+    "var_dia": 1.67,
+    "var_mes": -19.97,
+    "var_ano": -46.22,
+    "var_12m": -47.14,
     "data": "2026-12-11",
     "hist": [
      [
@@ -4164,7 +4164,7 @@
      ],
      [
       "2026-12-11",
-      274487.7892
+      275585.0214
      ]
     ]
    },
@@ -6205,112 +6205,112 @@
   ],
   "maiores_altas": [
    {
-    "ticker": "MBRF3",
-    "nome": "Marfrig",
-    "var": 4.99
+    "ticker": "YDUQ3",
+    "nome": "Yduqs Part",
+    "var": 5.56
+   },
+   {
+    "ticker": "CURY3",
+    "nome": "Cury S/A",
+    "var": 3.62
+   },
+   {
+    "ticker": "AXIA3",
+    "nome": "Axia Energia",
+    "var": 2.54
    },
    {
     "ticker": "TEND3",
     "nome": "Tenda",
-    "var": 1.11
+    "var": 2.13
    },
    {
-    "ticker": "PETR3",
-    "nome": "Petrobras",
-    "var": 0.77
-   },
-   {
-    "ticker": "POMO4",
-    "nome": "Marcopolo",
-    "var": 0.66
-   },
-   {
-    "ticker": "PETR4",
-    "nome": "Petrobras",
-    "var": 0.58
+    "ticker": "AZZA3",
+    "nome": "Azzas 2154",
+    "var": 2.13
    }
   ],
   "maiores_baixas": [
    {
-    "ticker": "CSNA3",
-    "nome": "Sid Nacional",
-    "var": -8.54
+    "ticker": "HAPV3",
+    "nome": "Hapvida",
+    "var": -10.39
    },
    {
-    "ticker": "CSAN3",
-    "nome": "Cosan",
-    "var": -8.16
+    "ticker": "PRIO3",
+    "nome": "Prio",
+    "var": -6.5
+   },
+   {
+    "ticker": "PETR3",
+    "nome": "Petrobras",
+    "var": -4.09
+   },
+   {
+    "ticker": "PETR4",
+    "nome": "Petrobras",
+    "var": -3.94
    },
    {
     "ticker": "BRAV3",
     "nome": "Brava",
-    "var": -7.37
-   },
-   {
-    "ticker": "HAPV3",
-    "nome": "Hapvida",
-    "var": -7.26
-   },
-   {
-    "ticker": "CEAB3",
-    "nome": "Cea Modas",
-    "var": -6.77
+    "var": -3.13
    }
   ],
   "ranking": {
    "dia": {
     "altas": [
      {
-      "ticker": "MBRF3",
-      "nome": "Marfrig",
-      "var": 4.99
+      "ticker": "YDUQ3",
+      "nome": "Yduqs Part",
+      "var": 5.56
+     },
+     {
+      "ticker": "CURY3",
+      "nome": "Cury S/A",
+      "var": 3.62
+     },
+     {
+      "ticker": "AXIA3",
+      "nome": "Axia Energia",
+      "var": 2.54
      },
      {
       "ticker": "TEND3",
       "nome": "Tenda",
-      "var": 1.11
+      "var": 2.13
      },
      {
-      "ticker": "PETR3",
-      "nome": "Petrobras",
-      "var": 0.77
-     },
-     {
-      "ticker": "POMO4",
-      "nome": "Marcopolo",
-      "var": 0.66
-     },
-     {
-      "ticker": "PETR4",
-      "nome": "Petrobras",
-      "var": 0.58
+      "ticker": "AZZA3",
+      "nome": "Azzas 2154",
+      "var": 2.13
      }
     ],
     "baixas": [
      {
-      "ticker": "CSNA3",
-      "nome": "Sid Nacional",
-      "var": -8.54
+      "ticker": "HAPV3",
+      "nome": "Hapvida",
+      "var": -10.39
      },
      {
-      "ticker": "CSAN3",
-      "nome": "Cosan",
-      "var": -8.16
+      "ticker": "PRIO3",
+      "nome": "Prio",
+      "var": -6.5
+     },
+     {
+      "ticker": "PETR3",
+      "nome": "Petrobras",
+      "var": -4.09
+     },
+     {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "var": -3.94
      },
      {
       "ticker": "BRAV3",
       "nome": "Brava",
-      "var": -7.37
-     },
-     {
-      "ticker": "HAPV3",
-      "nome": "Hapvida",
-      "var": -7.26
-     },
-     {
-      "ticker": "CEAB3",
-      "nome": "Cea Modas",
-      "var": -6.77
+      "var": -3.13
      }
     ],
     "n": 76
@@ -6320,174 +6320,174 @@
      {
       "ticker": "HAPV3",
       "nome": "Hapvida",
-      "var": 56.24
+      "var": 28.51
      },
      {
       "ticker": "BEEF3",
       "nome": "Minerva",
-      "var": 33.21
+      "var": 24.92
      },
      {
       "ticker": "MGLU3",
       "nome": "Magaz Luiza",
-      "var": 30.37
+      "var": 12.66
      },
      {
-      "ticker": "CSAN3",
-      "nome": "Cosan",
-      "var": 17.54
+      "ticker": "COGN3",
+      "nome": "Cogna On",
+      "var": 11.84
      },
      {
-      "ticker": "MRVE3",
-      "nome": "Mrv",
-      "var": 15.18
+      "ticker": "CSMG3",
+      "nome": "Copasa",
+      "var": 11.5
      }
     ],
     "baixas": [
      {
       "ticker": "CSNA3",
       "nome": "Sid Nacional",
-      "var": -34.02
+      "var": -37.39
      },
      {
       "ticker": "NATU3",
       "nome": "Natura",
-      "var": -23.06
+      "var": -25.8
      },
      {
       "ticker": "BRAV3",
       "nome": "Brava",
-      "var": -20.14
-     },
-     {
-      "ticker": "KLBN11",
-      "nome": "Klabin S/A",
-      "var": -19.95
+      "var": -22.97
      },
      {
       "ticker": "VIVA3",
       "nome": "Vivara S.A.",
-      "var": -19.92
+      "var": -20.38
+     },
+     {
+      "ticker": "BRAP4",
+      "nome": "Bradespar",
+      "var": -19.11
      }
     ],
     "n": 76,
-    "desde": "2026-11-10"
+    "desde": "2026-11-11"
    },
    "6m": {
     "altas": [
      {
       "ticker": "MGLU3",
       "nome": "Magaz Luiza",
-      "var": 59.47
+      "var": 65.33
      },
      {
       "ticker": "EMBJ3",
       "nome": "Embraer",
-      "var": 56.18
+      "var": 55.13
      },
      {
       "ticker": "FLRY3",
       "nome": "Fleury",
-      "var": 40.04
+      "var": 40.58
      },
      {
       "ticker": "UGPA3",
       "nome": "Ultrapar",
-      "var": 24.14
+      "var": 24.64
      },
      {
       "ticker": "SUZB3",
       "nome": "Suzano S.A.",
-      "var": 21.92
+      "var": 22.42
      }
     ],
     "baixas": [
      {
       "ticker": "USIM5",
       "nome": "Usiminas",
-      "var": -58.06
+      "var": -58.34
      },
      {
       "ticker": "TEND3",
       "nome": "Tenda",
-      "var": -56.27
+      "var": -56.5
      },
      {
       "ticker": "CSNA3",
       "nome": "Sid Nacional",
-      "var": -51.91
+      "var": -53.22
      },
      {
       "ticker": "NATU3",
       "nome": "Natura",
-      "var": -49.82
+      "var": -51.29
      },
      {
-      "ticker": "POMO4",
-      "nome": "Marcopolo",
-      "var": -47.07
+      "ticker": "BRAV3",
+      "nome": "Brava",
+      "var": -48.48
      }
     ],
     "n": 76,
-    "desde": "2026-06-11"
+    "desde": "2026-06-12"
    },
    "12m": {
     "altas": [
      {
       "ticker": "UGPA3",
       "nome": "Ultrapar",
-      "var": 49.37
-     },
-     {
-      "ticker": "PRIO3",
-      "nome": "Prio",
-      "var": 48.74
+      "var": 46.63
      },
      {
       "ticker": "FLRY3",
       "nome": "Fleury",
-      "var": 43.25
+      "var": 44.09
      },
      {
       "ticker": "CSMG3",
       "nome": "Copasa",
-      "var": 40.16
+      "var": 42.64
+     },
+     {
+      "ticker": "PRIO3",
+      "nome": "Prio",
+      "var": 41.46
      },
      {
       "ticker": "PETR3",
       "nome": "Petrobras",
-      "var": 39.81
+      "var": 36.86
      }
     ],
     "baixas": [
      {
       "ticker": "CSNA3",
       "nome": "Sid Nacional",
-      "var": -69.99
+      "var": -71.03
      },
      {
       "ticker": "VIVA3",
       "nome": "Vivara S.A.",
-      "var": -57.28
+      "var": -57.63
      },
      {
       "ticker": "HAPV3",
       "nome": "Hapvida",
-      "var": -50.74
+      "var": -57.32
      },
      {
       "ticker": "DIRR3",
       "nome": "Direcional",
-      "var": -50.17
+      "var": -49.86
      },
      {
       "ticker": "COGN3",
       "nome": "Cogna On",
-      "var": -49.44
+      "var": -49.73
      }
     ],
     "n": 76,
-    "desde": "2025-12-10"
+    "desde": "2025-12-11"
    }
   }
  },
@@ -8001,14 +8001,9 @@
   "media_b1_dez25_mwh": 786,
   "distribuidoras": [
    {
-    "uf": "PA",
-    "distribuidora": "EQUATORIAL PA",
-    "tarifa": 1.0432
-   },
-   {
-    "uf": "PI",
-    "distribuidora": "EQUATORIAL PI",
-    "tarifa": 1.0053
+    "uf": "RS",
+    "distribuidora": "CEEE-D",
+    "tarifa": 1.0043
    },
    {
     "uf": "MS",
@@ -8016,34 +8011,19 @@
     "tarifa": 0.9866
    },
    {
-    "uf": "GO",
-    "distribuidora": "EQUATORIAL GO",
-    "tarifa": 0.9544
+    "uf": "PA",
+    "distribuidora": "EQUATORIAL PA",
+    "tarifa": 0.9264
    },
    {
-    "uf": "RS",
-    "distribuidora": "RGE",
-    "tarifa": 0.9446
+    "uf": "PI",
+    "distribuidora": "EQUATORIAL PI",
+    "tarifa": 0.8887
    },
    {
-    "uf": "MG",
-    "distribuidora": "CEMIG-D",
-    "tarifa": 0.9033
-   },
-   {
-    "uf": "MT",
-    "distribuidora": "EMT",
-    "tarifa": 0.8994
-   },
-   {
-    "uf": "RJ",
-    "distribuidora": "ENEL RJ",
-    "tarifa": 0.8882
-   },
-   {
-    "uf": "BA",
-    "distribuidora": "COELBA",
-    "tarifa": 0.8777
+    "uf": "AM",
+    "distribuidora": "Âmbar Amazonas",
+    "tarifa": 0.8757
    },
    {
     "uf": "TO",
@@ -8051,14 +8031,14 @@
     "tarifa": 0.871
    },
    {
-    "uf": "RS",
-    "distribuidora": "CEEE-D",
-    "tarifa": 0.8258
+    "uf": "RJ",
+    "distribuidora": "ENEL RJ",
+    "tarifa": 0.8671
    },
    {
-    "uf": "PE",
-    "distribuidora": "Neoenergia PE",
-    "tarifa": 0.7989
+    "uf": "DF",
+    "distribuidora": "Neoenergia Brasília",
+    "tarifa": 0.8343
    },
    {
     "uf": "RR",
@@ -8066,34 +8046,44 @@
     "tarifa": 0.7895
    },
    {
+    "uf": "RS",
+    "distribuidora": "RGE",
+    "tarifa": 0.7881
+   },
+   {
+    "uf": "GO",
+    "distribuidora": "EQUATORIAL GO",
+    "tarifa": 0.7824
+   },
+   {
     "uf": "MA",
     "distribuidora": "EQUATORIAL MA",
-    "tarifa": 0.784
+    "tarifa": 0.7622
    },
    {
-    "uf": "PR",
-    "distribuidora": "COPEL-DIS",
-    "tarifa": 0.768
+    "uf": "BA",
+    "distribuidora": "COELBA",
+    "tarifa": 0.7441
    },
    {
-    "uf": "SC",
-    "distribuidora": "CELESC",
-    "tarifa": 0.7598
+    "uf": "MT",
+    "distribuidora": "EMT",
+    "tarifa": 0.7179
    },
    {
-    "uf": "AM",
-    "distribuidora": "Âmbar Amazonas",
-    "tarifa": 0.7509
+    "uf": "MG",
+    "distribuidora": "CEMIG-D",
+    "tarifa": 0.7153
    },
    {
-    "uf": "CE",
-    "distribuidora": "ENEL CE",
-    "tarifa": 0.7017
+    "uf": "AP",
+    "distribuidora": "CEA",
+    "tarifa": 0.7015
    },
    {
-    "uf": "RJ",
-    "distribuidora": "LIGHT SESA",
-    "tarifa": 0.6983
+    "uf": "PE",
+    "distribuidora": "Neoenergia PE",
+    "tarifa": 0.6914
    },
    {
     "uf": "AL",
@@ -8101,24 +8091,19 @@
     "tarifa": 0.69
    },
    {
-    "uf": "AP",
-    "distribuidora": "CEA",
-    "tarifa": 0.6868
+    "uf": "RJ",
+    "distribuidora": "LIGHT SESA",
+    "tarifa": 0.6878
    },
    {
     "uf": "ES",
     "distribuidora": "EDP ES",
-    "tarifa": 0.6865
+    "tarifa": 0.6743
    },
    {
     "uf": "RN",
     "distribuidora": "COSERN",
-    "tarifa": 0.6612
-   },
-   {
-    "uf": "DF",
-    "distribuidora": "Neoenergia Brasília",
-    "tarifa": 0.6499
+    "tarifa": 0.6706
    },
    {
     "uf": "SP",
@@ -8136,9 +8121,24 @@
     "tarifa": 0.6119
    },
    {
+    "uf": "PR",
+    "distribuidora": "COPEL-DIS",
+    "tarifa": 0.6077
+   },
+   {
     "uf": "PB",
     "distribuidora": "EPB",
-    "tarifa": 0.586
+    "tarifa": 0.5998
+   },
+   {
+    "uf": "SC",
+    "distribuidora": "CELESC",
+    "tarifa": 0.5966
+   },
+   {
+    "uf": "CE",
+    "distribuidora": "ENEL CE",
+    "tarifa": 0.5727
    }
   ]
  },
