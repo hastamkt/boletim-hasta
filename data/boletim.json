@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T02:01:57-03:00",
+ "atualizado_em": "2026-12-16T04:21:08-03:00",
  "modo": "automatico",
  "mercado": {
   "data": "2026-12-14",
@@ -3115,17 +3115,13 @@
     "id": "bitcoin",
     "nome": "Bitcoin",
     "unidade": "R$",
-    "valor": 260586.4775,
-    "var_dia": -1.43,
-    "var_mes": -24.45,
-    "var_ano": -49.23,
-    "var_12m": -48.72,
+    "valor": 254588.133,
+    "var_dia": -0.51,
+    "var_mes": -26.19,
+    "var_ano": -50.4,
+    "var_12m": -49.9,
     "data": "2026-12-15",
     "hist": [
-     [
-      "2026-03-30",
-      394729.7128
-     ],
      [
       "2026-03-31",
       393834.4389
@@ -4159,8 +4155,12 @@
       264355.066
      ],
      [
+      "2026-12-14",
+      255895.9724
+     ],
+     [
       "2026-12-15",
-      260586.4775
+      254588.133
      ]
     ]
    },
@@ -4168,12 +4168,12 @@
     "id": "brent",
     "nome": "Petróleo Brent",
     "unidade": "US$",
-    "valor": 83.17,
-    "var_dia": -1.9,
-    "var_mes": -13.06,
-    "var_ano": 36.68,
-    "var_12m": 41.16,
-    "data": "2026-12-15",
+    "valor": 82.33,
+    "var_dia": -1.01,
+    "var_mes": -13.93,
+    "var_ano": 35.3,
+    "var_12m": 39.73,
+    "data": "2026-12-16",
     "hist": [
      [
       "2025-12-16",
@@ -5178,6 +5178,10 @@
      [
       "2026-12-15",
       83.17
+     ],
+     [
+      "2026-12-16",
+      82.33
      ]
     ]
    },
@@ -5185,12 +5189,12 @@
     "id": "wti",
     "nome": "Petróleo WTI",
     "unidade": "US$",
-    "valor": 76.08,
-    "var_dia": -1.86,
-    "var_mes": -7.67,
-    "var_ano": 32.5,
-    "var_12m": 37.65,
-    "data": "2026-12-15",
+    "valor": 76.46,
+    "var_dia": 0.5,
+    "var_mes": -7.21,
+    "var_ano": 33.16,
+    "var_12m": 38.34,
+    "data": "2026-12-16",
     "hist": [
      [
       "2025-12-16",
@@ -6195,6 +6199,10 @@
      [
       "2026-12-15",
       76.08
+     ],
+     [
+      "2026-12-16",
+      76.46
      ]
     ]
    }
@@ -6496,7 +6504,7 @@
    "proxima_reuniao": "8 e 9 de dezembro de 2026",
    "hist": [
     [
-     "2022-07-19",
+     "2022-07-20",
      13.25
     ],
     [
@@ -6580,7 +6588,7 @@
      13.75
     ],
     [
-     "2026-12-15",
+     "2026-12-16",
      13.75
     ]
    ]
@@ -7997,6 +8005,11 @@
   "media_b1_dez25_mwh": 786,
   "distribuidoras": [
    {
+    "uf": "RJ",
+    "distribuidora": "ENEL RJ",
+    "tarifa": 1.0611
+   },
+   {
     "uf": "RS",
     "distribuidora": "CEEE-D",
     "tarifa": 1.0043
@@ -8012,29 +8025,19 @@
     "tarifa": 0.9544
    },
    {
-    "uf": "PA",
-    "distribuidora": "EQUATORIAL PA",
-    "tarifa": 0.9473
-   },
-   {
     "uf": "RS",
     "distribuidora": "RGE",
     "tarifa": 0.9446
    },
    {
-    "uf": "MT",
-    "distribuidora": "EMT",
-    "tarifa": 0.8994
+    "uf": "PA",
+    "distribuidora": "EQUATORIAL PA",
+    "tarifa": 0.9264
    },
    {
     "uf": "PI",
     "distribuidora": "EQUATORIAL PI",
-    "tarifa": 0.895
-   },
-   {
-    "uf": "RJ",
-    "distribuidora": "ENEL RJ",
-    "tarifa": 0.8777
+    "tarifa": 0.8887
    },
    {
     "uf": "TO",
@@ -8042,14 +8045,9 @@
     "tarifa": 0.871
    },
    {
-    "uf": "MA",
-    "distribuidora": "EQUATORIAL MA",
-    "tarifa": 0.7763
-   },
-   {
-    "uf": "RN",
-    "distribuidora": "COSERN",
-    "tarifa": 0.7758
+    "uf": "AL",
+    "distribuidora": "EQUATORIAL AL",
+    "tarifa": 0.8514
    },
    {
     "uf": "AM",
@@ -8057,9 +8055,9 @@
     "tarifa": 0.771
    },
    {
-    "uf": "SC",
-    "distribuidora": "CELESC",
-    "tarifa": 0.7598
+    "uf": "MA",
+    "distribuidora": "EQUATORIAL MA",
+    "tarifa": 0.7622
    },
    {
     "uf": "BA",
@@ -8067,24 +8065,19 @@
     "tarifa": 0.7555
    },
    {
+    "uf": "MT",
+    "distribuidora": "EMT",
+    "tarifa": 0.7294
+   },
+   {
     "uf": "MG",
     "distribuidora": "CEMIG-D",
-    "tarifa": 0.7153
+    "tarifa": 0.7271
    },
    {
-    "uf": "PB",
-    "distribuidora": "EPB",
-    "tarifa": 0.7097
-   },
-   {
-    "uf": "AL",
-    "distribuidora": "EQUATORIAL AL",
-    "tarifa": 0.7026
-   },
-   {
-    "uf": "RJ",
-    "distribuidora": "LIGHT SESA",
-    "tarifa": 0.6878
+    "uf": "CE",
+    "distribuidora": "ENEL CE",
+    "tarifa": 0.7017
    },
    {
     "uf": "AP",
@@ -8102,9 +8095,19 @@
     "tarifa": 0.6818
    },
    {
+    "uf": "RJ",
+    "distribuidora": "LIGHT SESA",
+    "tarifa": 0.6774
+   },
+   {
     "uf": "RR",
     "distribuidora": "Âmbar Roraima",
-    "tarifa": 0.6754
+    "tarifa": 0.67
+   },
+   {
+    "uf": "RN",
+    "distribuidora": "COSERN",
+    "tarifa": 0.6612
    },
    {
     "uf": "DF",
@@ -8117,9 +8120,9 @@
     "tarifa": 0.6401
    },
    {
-    "uf": "SP",
-    "distribuidora": "ELETROPAULO",
-    "tarifa": 0.6231
+    "uf": "PR",
+    "distribuidora": "COPEL-DIS",
+    "tarifa": 0.6277
    },
    {
     "uf": "SE",
@@ -8127,14 +8130,19 @@
     "tarifa": 0.6194
    },
    {
-    "uf": "PR",
-    "distribuidora": "COPEL-DIS",
-    "tarifa": 0.6077
+    "uf": "SP",
+    "distribuidora": "ELETROPAULO",
+    "tarifa": 0.6119
    },
    {
-    "uf": "CE",
-    "distribuidora": "ENEL CE",
-    "tarifa": 0.5937
+    "uf": "PB",
+    "distribuidora": "EPB",
+    "tarifa": 0.586
+   },
+   {
+    "uf": "SC",
+    "distribuidora": "CELESC",
+    "tarifa": 0.5752
    }
   ]
  },
