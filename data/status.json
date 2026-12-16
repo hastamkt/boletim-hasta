@@ -1,36 +1,40 @@
 {
  "mercado": {
   "ok": true,
-  "em": "2026-12-16T06:37:36-03:00"
+  "em": "2026-12-16T17:16:21-03:00"
  },
  "juros": {
   "ok": true,
-  "em": "2026-12-16T06:37:36-03:00"
+  "em": "2026-12-16T17:16:21-03:00"
  },
  "inflacao": {
   "ok": true,
-  "em": "2026-12-16T06:37:36-03:00"
+  "em": "2026-12-16T17:16:21-03:00"
  },
  "ceagesp": {
   "ok": true,
-  "em": "2026-12-16T06:37:36-03:00"
+  "em": "2026-12-16T17:16:21-03:00"
  },
  "cepea": {
   "ok": true,
-  "em": "2026-12-16T06:37:36-03:00"
+  "em": "2026-12-16T17:16:21-03:00"
  },
  "combustiveis": {
-  "ok": true,
-  "em": "2026-12-16T06:37:36-03:00"
+  "ok": false,
+  "em": "2026-12-16T17:16:21-03:00",
+  "erro": "ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "ultimo_ok": "2026-12-16T06:37:36-03:00"
  },
  "energia": {
-  "ok": true,
-  "em": "2026-12-16T06:37:36-03:00"
+  "ok": false,
+  "em": "2026-12-16T17:16:21-03:00",
+  "erro": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=tarifas-distribuidoras-energia-eletrica (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))",
+  "ultimo_ok": "2026-12-16T06:37:36-03:00"
  },
  "ibge": {
   "ok": false,
-  "em": "2026-12-16T06:37:36-03:00",
-  "erro": "IndexError: list index out of range",
-  "ultimo_ok": "2026-12-16T04:21:08-03:00"
+  "em": "2026-12-16T17:16:21-03:00",
+  "erro": "HTTPError: 403 Client Error: Forbidden for url: https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N3%5Ball%5D%7CN1%5Ball%5D",
+  "ultimo_ok": "2026-12-16T06:37:36-03:00"
  }
 }
