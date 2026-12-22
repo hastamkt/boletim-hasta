@@ -120,7 +120,8 @@ a { color: var(--roxo); }
 .logo-rodape { height: 60px; width: auto; }
 .rodape-links { display: flex; flex-wrap: wrap; gap: 16px; font-family: var(--f-cab); font-weight: 600; }
 .rodape a { color: var(--roxo); text-decoration: none; }
-.rodape a:hover { text-decoration: underline; }
+.rodape button { padding: 0; border: 0; background: none; color: var(--roxo); font: inherit; cursor: pointer; }
+.rodape button:hover, .rodape a:hover { text-decoration: underline; }
 /* modo incorporado (iframe dentro do hastamarketing.com) */
 .embed .topo { position: static; }
 .embed .hero { padding-top: 18px; }
