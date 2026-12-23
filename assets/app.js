@@ -128,15 +128,44 @@
 
   /* ---------------- Juros e inflação ---------------- */
   var gInfl = null;
+  /* Reuniões do Copom: [primeiro dia, dia da decisão]. O Banco Central publica o calendário do ano seguinte
+     em junho; quando a lista acaba, a próxima reunião apenas deixa de aparecer. */
+  var COPOM = [["2026-12-08", "2026-12-09"], ["2027-01-26", "2027-01-27"], ["2027-03-16", "2027-03-17"], ["2027-04-27", "2027-04-28"],
+    ["2027-06-15", "2027-06-16"], ["2027-08-03", "2027-08-04"], ["2027-09-21", "2027-09-22"], ["2027-10-26", "2027-10-27"], ["2027-12-07", "2027-12-08"]];
+  var MES_NOME = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+  function hojeBR() { return new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10); }
+  function copom(s, hoje) {
+    var passadas = COPOM.filter(function (r) { return r[1] < hoje; }), prox = COPOM.find(function (r) { return r[1] >= hoje; });
+    var r = { decisao: s.decisao, resultado: s.resultado, proxima: null };
+    if (prox) { var f = prox[1].split("-"); r.proxima = +prox[0].slice(8) + " e " + +f[2] + " de " + MES_NOME[+f[1] - 1] + " de " + f[0]; }
+    var ult = passadas.length ? passadas[passadas.length - 1][1] : null;
+    if (ult && ult > (s.decisao || "")) {
+      // A taxa nova vale a partir do dia seguinte: sem dado posterior à decisão, o resultado fica em branco.
+      var h = s.hist || [], antes = h.filter(function (p) { return p[0] <= ult; }).pop(), agora = h[h.length - 1];
+      r.decisao = ult; r.resultado = "";
+      if (antes && agora && agora[0] > ult) {
+        var dif = agora[1] - antes[1];
+        r.resultado = dif ? (dif > 0 ? "Alta" : "Corte") + " de " + num(Math.abs(dif), 2) + " p.p." : "Manutenção";
+      }
+    }
+    return r;
+  }
+  /* "11/12 (novembro)" é a divulgação do mês seguinte ao da referência; some depois que a data passa. */
+  function proxValido(i, hoje) {
+    var m = /^(\d{2})\/(\d{2})/.exec(i.prox || ""); if (!m || !i.ref) return false;
+    var ano = +i.ref.slice(0, 4) + (+m[2] < +i.ref.slice(5, 7) ? 1 : 0);
+    return ano + "-" + m[2] + "-" + m[1] >= hoje;
+  }
   function juros(d) {
     var box = $("kpis-juros");
     var s = d.juros && d.juros.selic;
     if (s) {
+      var cp = copom(s, hojeBR());
       var dif = s.anterior != null ? s.atual - s.anterior : null;
-      box.appendChild(kpi({ nome: "Selic (meta)", valor: num(s.atual, 2) + "<small>% a.a.</small>", variacao: "Copom " + dataBR(s.decisao) + (s.resultado ? " · " + s.resultado : ""), sub: (s.proxima_reuniao ? "Próxima reunião: " + s.proxima_reuniao : "") + (dif ? " · " + (dif > 0 ? "+" : "") + num(dif, 2) + " p.p. vs. ciclo anterior" : ""), spark: s.hist }));
+      box.appendChild(kpi({ nome: "Selic (meta)", valor: num(s.atual, 2) + "<small>% a.a.</small>", variacao: "Copom " + dataBR(cp.decisao) + (cp.resultado ? " · " + cp.resultado : ""), sub: (cp.proxima ? "Próxima reunião: " + cp.proxima : "") + (dif ? " · " + (dif > 0 ? "+" : "") + num(dif, 2) + " p.p. vs. ciclo anterior" : ""), spark: s.hist }));
     }
     (d.inflacao || []).forEach(function (i) {
-      box.appendChild(kpi({ nome: i.nome + " · " + refMes(i.ref), valor: pct(i.mes), variacao: "12 meses: " + pct(i.acum12) + (i.acum_ano != null ? " · ano: " + pct(i.acum_ano) : ""), sub: i.fonte + (i.prox ? " · próximo: " + i.prox : "") }));
+      box.appendChild(kpi({ nome: i.nome + " · " + refMes(i.ref), valor: pct(i.mes), variacao: "12 meses: " + pct(i.acum12) + (i.acum_ano != null ? " · ano: " + pct(i.acum_ano) : ""), sub: i.fonte + (proxValido(i, hojeBR()) ? " · próximo: " + i.prox : "") }));
     });
     var indices = (d.inflacao || []).map(function (i) { return { v: i.id, t: i.nome }; });
     var estado = { id: indices.length ? (d.inflacao.find(function (i) { return i.id === "igpm"; }) ? "igpm" : indices[0].v) : null, modo: "mes" };
@@ -444,6 +473,15 @@
   }
   function cadastro() {
     var modal = $("cadastro"); if (!modal || jaCadastrado()) return;
+    // Quem já entrou na Conta Hasta não precisa se cadastrar de novo.
+    var decidido = false;
+    function decidir(logado) { if (decidido) return; decidido = true; if (logado) lembrar(); else pedirCadastro(modal); }
+    setTimeout(function () { decidir(false); }, 2500);
+    fetch("https://hastamarketing.com/api/boletim/acesso", { credentials: "include" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { decidir(!!(j && j.logado)); }, function () { decidir(false); });
+  }
+  function pedirCadastro(modal) {
     document.documentElement.classList.add("bloqueado"); modal.hidden = false;
     var f = $("cad-form"), erro = $("cad-erro"), btn = $("cad-btn");
     f.telefone.addEventListener("input", function () { f.telefone.value = mascaraTel(f.telefone.value); });
