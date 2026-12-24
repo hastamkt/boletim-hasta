@@ -1,7 +1,5 @@
 /* Boletim Hasta — identidade: fundo branco, texto preto, títulos roxo #4f1964,
-   caixas amarelo #fedb00, detalhes #ffb600. Intro Rust é fonte comercial:
-   coloque o arquivo em assets/fonts/IntroRust.woff2 para ativá-la. */
-@font-face { font-family: "Intro Rust"; src: url("fonts/IntroRust.woff2") format("woff2"); font-display: swap; }
+   caixas amarelo #fedb00, detalhes #ffb600. */
 
 :root {
   --roxo: #4f1964;
@@ -16,7 +14,7 @@
   /* séries validadas (contraste ≥3:1 e separação para daltonismo) */
   --serie-1: #7a3a96;
   --serie-2: #b07a00;
-  --f-titulo: "Intro Rust", "League Spartan", system-ui, sans-serif;
+  --f-titulo: "League Spartan", system-ui, sans-serif;
   --f-sub: "League Spartan", system-ui, sans-serif;
   --f-cab: "Inter", system-ui, sans-serif;
   --f-corpo: "Montserrat", system-ui, sans-serif;
