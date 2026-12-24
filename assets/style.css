@@ -154,9 +154,9 @@ a { color: var(--roxo); }
 .cad-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .cad-erro { color: #9a1b1b; font-size: calc(13px * var(--fs, 1)); margin: 0; min-height: 0; }
 .cad-erro:empty { display: none; }
-#cad-btn { font: 700 calc(15px * var(--fs, 1)) var(--f-cab); background: var(--roxo); color: #fff; border: 0; border-radius: 10px; padding: 13px; cursor: pointer; }
-#cad-btn:hover { background: #3c1250; }
-#cad-btn:disabled { opacity: .6; cursor: wait; }
+#cad-btn, #cad-volta-btn { font: 700 calc(15px * var(--fs, 1)) var(--f-cab); background: var(--roxo); color: #fff; border: 0; border-radius: 10px; padding: 13px; cursor: pointer; }
+#cad-btn:hover, #cad-volta-btn:hover { background: #3c1250; }
+#cad-btn:disabled, #cad-volta-btn:disabled { opacity: .6; cursor: wait; }
 .cad-lgpd { font-size: calc(11.5px * var(--fs, 1)); color: var(--texto-3); margin: 2px 0 0; }
 
 .cad-link { background: none; border: 0; color: var(--roxo); font: 600 calc(13px * var(--fs, 1)) var(--f-cab); text-decoration: underline; cursor: pointer; padding: 2px; }
