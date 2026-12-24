@@ -19,12 +19,8 @@ function doPost(e) {
   } finally { lock.releaseLock(); }
   return resposta({ ok: true });
 }
-function doGet(e) {
-  var p = (e && e.parameter) || {};
-  if (p.acao === "verificar") {
-    var email = limpa(p.email, 160).toLowerCase();
-    return resposta({ cadastrado: !!email && existe(planilha(), email) });   // responde só sim/não
-  }
+function doGet() {
+  // Não confirma mais se um e-mail está cadastrado (evitava enumeração de e-mail).
   return resposta({ ok: true, servico: "cadastro boletim hasta" });
 }
 function planilha() { return SpreadsheetApp.openById("1koTX6iR6B6m7seGNlBPS6iYSQa1PzeVSc5Gn1BZg4V0").getSheets()[0]; }
