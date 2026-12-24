@@ -510,13 +510,12 @@
     $("cad-novo").onclick = function () { volta.hidden = true; f.hidden = false; };
     volta.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var email = volta.email.value.trim().toLowerCase(), url = (window.BOLETIM_CONFIG || {}).cadastroUrl;
+      var email = volta.email.value.trim().toLowerCase();
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { vErro.textContent = "Informe um e-mail válido."; return; }
-      vErro.textContent = ""; vBtn.disabled = true; vBtn.textContent = "Verificando…";
-      fetch(url + "?acao=verificar&email=" + encodeURIComponent(email)).then(function (r) { return r.json(); }).then(function (j) {
-        if (j && j.cadastrado) { lembrar(); modal.hidden = true; document.documentElement.classList.remove("bloqueado"); avisarAltura(); }
-        else { vErro.textContent = "Não encontramos esse e-mail. Faça o cadastro rapidinho."; vBtn.disabled = false; vBtn.textContent = "Entrar"; }
-      }).catch(function () { vErro.textContent = "Não foi possível verificar agora. Tente de novo."; vBtn.disabled = false; vBtn.textContent = "Entrar"; });
+      // Não consulta mais o servidor (evitava enumeração de e-mail): o gate é só
+      // captura de lead, não login. Confia em quem diz já ser cadastrado e libera.
+      vErro.textContent = "";
+      lembrar(); modal.hidden = true; document.documentElement.classList.remove("bloqueado"); avisarAltura();
     });
   }
 
