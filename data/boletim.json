@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T14:43:14-03:00",
+ "atualizado_em": "2026-12-25T17:29:57-03:00",
  "modo": "automatico",
  "mercado": {
   "data": "2026-12-23",
@@ -3119,11 +3119,11 @@
     "id": "bitcoin",
     "nome": "Bitcoin",
     "unidade": "R$",
-    "valor": 278562.0199,
-    "var_dia": 0.28,
-    "var_mes": -17.27,
-    "var_ano": -44.41,
-    "var_12m": -43.46,
+    "valor": 278596.8088,
+    "var_dia": 0.29,
+    "var_mes": -17.26,
+    "var_ano": -44.4,
+    "var_12m": -43.45,
     "data": "2026-12-24",
     "hist": [
      [
@@ -4164,7 +4164,7 @@
      ],
      [
       "2026-12-24",
-      278562.0199
+      278596.8088
      ]
     ]
    },
@@ -8007,24 +8007,9 @@
   "media_b1_dez25_mwh": 786,
   "distribuidoras": [
    {
-    "uf": "PI",
-    "distribuidora": "EQUATORIAL PI",
-    "tarifa": 1.0053
-   },
-   {
     "uf": "RS",
-    "distribuidora": "CEEE-D",
-    "tarifa": 1.0043
-   },
-   {
-    "uf": "MS",
-    "distribuidora": "EMS",
-    "tarifa": 0.9866
-   },
-   {
-    "uf": "GO",
-    "distribuidora": "EQUATORIAL GO",
-    "tarifa": 0.9544
+    "distribuidora": "RGE",
+    "tarifa": 0.9446
    },
    {
     "uf": "PA",
@@ -8032,14 +8017,34 @@
     "tarifa": 0.9264
    },
    {
+    "uf": "MG",
+    "distribuidora": "CEMIG-D",
+    "tarifa": 0.9033
+   },
+   {
+    "uf": "MT",
+    "distribuidora": "EMT",
+    "tarifa": 0.8994
+   },
+   {
+    "uf": "RJ",
+    "distribuidora": "LIGHT SESA",
+    "tarifa": 0.8806
+   },
+   {
     "uf": "BA",
     "distribuidora": "COELBA",
     "tarifa": 0.8777
    },
    {
-    "uf": "RJ",
-    "distribuidora": "ENEL RJ",
-    "tarifa": 0.8777
+    "uf": "AM",
+    "distribuidora": "Âmbar Amazonas",
+    "tarifa": 0.8757
+   },
+   {
+    "uf": "PI",
+    "distribuidora": "EQUATORIAL PI",
+    "tarifa": 0.8727
    },
    {
     "uf": "TO",
@@ -8047,59 +8052,54 @@
     "tarifa": 0.871
    },
    {
+    "uf": "RJ",
+    "distribuidora": "ENEL RJ",
+    "tarifa": 0.8671
+   },
+   {
     "uf": "AL",
     "distribuidora": "EQUATORIAL AL",
     "tarifa": 0.8514
    },
    {
-    "uf": "ES",
-    "distribuidora": "EDP ES",
-    "tarifa": 0.8437
-   },
-   {
-    "uf": "DF",
-    "distribuidora": "Neoenergia Brasília",
-    "tarifa": 0.8343
+    "uf": "RS",
+    "distribuidora": "CEEE-D",
+    "tarifa": 0.8446
    },
    {
     "uf": "SP",
-    "distribuidora": "EDP SP",
-    "tarifa": 0.8017
+    "distribuidora": "ELETROPAULO",
+    "tarifa": 0.7894
    },
    {
-    "uf": "RS",
-    "distribuidora": "RGE",
-    "tarifa": 0.7957
+    "uf": "MS",
+    "distribuidora": "EMS",
+    "tarifa": 0.7856
    },
    {
-    "uf": "RR",
-    "distribuidora": "Âmbar Roraima",
-    "tarifa": 0.7895
+    "uf": "GO",
+    "distribuidora": "EQUATORIAL GO",
+    "tarifa": 0.7824
    },
    {
     "uf": "MA",
     "distribuidora": "EQUATORIAL MA",
-    "tarifa": 0.7622
+    "tarifa": 0.7763
    },
    {
-    "uf": "AM",
-    "distribuidora": "Âmbar Amazonas",
-    "tarifa": 0.7509
+    "uf": "RN",
+    "distribuidora": "COSERN",
+    "tarifa": 0.7758
    },
    {
-    "uf": "MG",
-    "distribuidora": "CEMIG-D",
-    "tarifa": 0.7271
+    "uf": "PR",
+    "distribuidora": "COPEL-DIS",
+    "tarifa": 0.768
    },
    {
-    "uf": "MT",
-    "distribuidora": "EMT",
-    "tarifa": 0.7179
-   },
-   {
-    "uf": "CE",
-    "distribuidora": "ENEL CE",
-    "tarifa": 0.7017
+    "uf": "SC",
+    "distribuidora": "CELESC",
+    "tarifa": 0.7598
    },
    {
     "uf": "AP",
@@ -8107,9 +8107,9 @@
     "tarifa": 0.6868
    },
    {
-    "uf": "RJ",
-    "distribuidora": "LIGHT SESA",
-    "tarifa": 0.6774
+    "uf": "ES",
+    "distribuidora": "EDP ES",
+    "tarifa": 0.6743
    },
    {
     "uf": "PE",
@@ -8117,19 +8117,19 @@
     "tarifa": 0.6709
    },
    {
-    "uf": "RN",
-    "distribuidora": "COSERN",
-    "tarifa": 0.6498
+    "uf": "RR",
+    "distribuidora": "Âmbar Roraima",
+    "tarifa": 0.67
    },
    {
-    "uf": "PR",
-    "distribuidora": "COPEL-DIS",
-    "tarifa": 0.6277
+    "uf": "DF",
+    "distribuidora": "Neoenergia Brasília",
+    "tarifa": 0.6499
    },
    {
     "uf": "SP",
-    "distribuidora": "ELETROPAULO",
-    "tarifa": 0.6231
+    "distribuidora": "EDP SP",
+    "tarifa": 0.6323
    },
    {
     "uf": "SE",
@@ -8139,12 +8139,12 @@
    {
     "uf": "PB",
     "distribuidora": "EPB",
-    "tarifa": 0.5998
+    "tarifa": 0.586
    },
    {
-    "uf": "SC",
-    "distribuidora": "CELESC",
-    "tarifa": 0.5864
+    "uf": "CE",
+    "distribuidora": "ENEL CE",
+    "tarifa": 0.5727
    }
   ]
  },
