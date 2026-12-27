@@ -1,36 +1,38 @@
 {
  "mercado": {
   "ok": true,
-  "em": "2026-12-26T13:51:13-03:00"
+  "em": "2026-12-27T14:22:50-03:00"
  },
  "juros": {
   "ok": true,
-  "em": "2026-12-26T13:51:13-03:00"
+  "em": "2026-12-27T14:22:50-03:00"
  },
  "inflacao": {
   "ok": true,
-  "em": "2026-12-26T13:51:13-03:00"
+  "em": "2026-12-27T14:22:50-03:00"
  },
  "ceagesp": {
   "ok": true,
-  "em": "2026-12-26T13:51:13-03:00"
+  "em": "2026-12-27T14:22:50-03:00"
  },
  "cepea": {
   "ok": true,
-  "em": "2026-12-26T13:51:13-03:00"
+  "em": "2026-12-27T14:22:50-03:00"
  },
  "combustiveis": {
   "ok": true,
-  "em": "2026-12-26T13:51:13-03:00"
+  "em": "2026-12-27T14:22:50-03:00"
  },
  "energia": {
-  "ok": true,
-  "em": "2026-12-26T13:51:13-03:00"
+  "ok": false,
+  "em": "2026-12-27T14:22:50-03:00",
+  "erro": "SSLError: HTTPSConnectionPool(host='dadosabertos.aneel.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=tarifas-distribuidoras-energia-eletrica (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))",
+  "ultimo_ok": "2026-12-26T13:51:13-03:00"
  },
  "ibge": {
   "ok": false,
-  "em": "2026-12-26T13:51:13-03:00",
+  "em": "2026-12-27T14:22:50-03:00",
   "erro": "IndexError: list index out of range",
-  "ultimo_ok": "2026-12-25T22:44:42-03:00"
+  "ultimo_ok": "2026-12-26T13:51:13-03:00"
  }
 }
