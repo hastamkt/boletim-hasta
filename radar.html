@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar B3 | Boletim Econômico Hasta</title>
+<meta name="description" content="Radar B3, da Hasta: faixa provável de preço, notas por critério e resultados das ações do Ibovespa, com dados públicos.">
+<meta property="og:title" content="Radar B3 | Boletim Econômico Hasta">
+<meta property="og:description" content="Faixa provável de preço, notas e resultados das ações do Ibovespa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=League+Spartan:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/hasta-fonte.js"></script>
+<script src="assets/hasta-medicao.js" defer></script>
+</head>
+<body class="radar">
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="marca" href="https://hastamarketing.com" target="_top" aria-label="Hasta — página inicial"><img src="assets/logo-hasta.png" alt="hasta.mkt" class="logo" width="132" height="37"><span class="marca-tag">radar b3</span></a>
+    <div class="topo-dir">
+      <div class="atualizado" id="atualizado">Carregando…</div>
+      <span class="hasta-fonte" role="group" aria-label="Tamanho do texto"><button type="button" data-fonte="-1" aria-label="Diminuir o texto" title="Diminuir o texto" style="font-size:13px">A−</button><button type="button" data-fonte="1" aria-label="Aumentar o texto" title="Aumentar o texto" style="font-size:17px">A+</button></span>
+    </div>
+  </div>
+  <nav class="wrap abas" aria-label="Seções">
+    <a href="./#mercado">← Boletim</a><a href="#destaques">Destaques</a><a href="#ibovespa">Ibovespa</a><a href="#empresa">Empresa</a><a href="#acoes">Todas as ações</a><a href="#commodities">Commodities</a><a href="#clima">Clima e mundo</a><a href="#testes">Como ler</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Radar B3</h1>
+    <p>As ações do Ibovespa em números: quanto cada uma pode oscilar, como vai o resultado da empresa e o que mexe com ela.</p>
+    <p class="aviso"><b>Estudo estatístico, não é recomendação de investimento.</b> O Radar mede risco. Ele não prevê se uma ação vai subir ou cair.</p>
+    <p class="aviso atraso" id="atraso" hidden></p>
+  </section>
+
+  <div id="radar" aria-live="polite"><p class="sub">Carregando os dados do Radar…</p></div>
+</main>
+
+<footer class="rodape"><div class="wrap rodape-in">
+  <img src="assets/logo-hasta-dizeres.png" alt="hasta.mkt — Representação &amp; Marketing" class="logo-rodape" width="195" height="67">
+  <div class="rodape-links"><span>Boletim elaborado pela Hasta</span><a href="https://www.instagram.com/hasta.mkt" target="_blank" rel="noopener">@hasta.mkt</a><a href="mailto:contato@hastamarketing.com">contato@hastamarketing.com</a><a href="https://hastamarketing.com" target="_top">hastamarketing.com</a><button type="button" data-cookies>Preferências de cookies</button></div>
+</div></footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<!-- Cadastro: libera o boletim após nome, telefone e e-mail -->
+<div id="cadastro" class="cadastro" role="dialog" aria-modal="true" aria-labelledby="cad-titulo" hidden>
+  <form id="cad-form" class="cad-caixa" novalidate>
+    <img src="assets/logo-hasta.png" alt="hasta.mkt" class="cad-logo" width="132" height="37">
+    <h2 id="cad-titulo">Acesse o Boletim Econômico</h2>
+    <p class="cad-sub">Gratuito. Preencha uma vez e acompanhe mercado, inflação, agro, combustíveis e energia atualizados todos os dias.</p>
+    <label>Nome<input name="nome" autocomplete="name" required maxlength="120"></label>
+    <label>Telefone (WhatsApp)<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(27) 99999-9999" maxlength="16"></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+    <input name="site" class="cad-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="cad-check"><input type="checkbox" name="aceite" required> <span>Autorizo a Hasta a guardar meus dados para me enviar o boletim e conteúdos relacionados. Posso pedir a exclusão a qualquer momento.</span></label>
+    <p class="cad-erro" id="cad-erro" role="alert"></p>
+    <button type="submit" id="cad-btn">Acessar o boletim</button>
+    <button type="button" class="cad-link" id="cad-ja">Já me cadastrei</button>
+    <p class="cad-lgpd">Seus dados ficam com a Hasta, não são vendidos nem compartilhados e são tratados conforme a LGPD. Para corrigir ou excluir, escreva para <a href="mailto:contato@hastamarketing.com">contato@hastamarketing.com</a>.</p>
+  </form>
+  <form id="cad-volta" class="cad-caixa" novalidate hidden>
+    <img src="assets/logo-hasta.png" alt="hasta.mkt" class="cad-logo" width="132" height="37">
+    <h2>Bem-vindo de volta</h2>
+    <p class="cad-sub">Informe o e-mail que você usou no cadastro.</p>
+    <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+    <p class="cad-erro" id="cad-volta-erro" role="alert"></p>
+    <button type="submit" id="cad-volta-btn">Entrar</button>
+    <button type="button" class="cad-link" id="cad-novo">Ainda não tenho cadastro</button>
+  </form>
+</div>
+<script>
+  /* Cole aqui o endereço do App da Web do Google Apps Script (planilha de cadastros) */
+  window.BOLETIM_CONFIG = { cadastroUrl: "https://script.google.com/macros/s/AKfycbzEqS5k3AY3t5iBWHWlSL0E4zATWGSYNvV6ykXsFdU8jKNyyXXZBg8mT0vaFaP84Lim/exec" };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="assets/cadastro.js"></script>
+<script src="assets/radar.js"></script>
+<div id="hasta-cookies"></div>
+</body>
+</html>

@@ -69,7 +69,7 @@ jobs:
       # GoDaddy WordPress Gerenciado (só aceita SFTP). Roda se SFTP_SERVER estiver cadastrado.
       - name: Montar pasta do site
         if: env.SFTP_SERVER != ''
-        run: mkdir -p _site && cp -r index.html assets data _site/
+        run: mkdir -p _site && cp -r index.html radar.html assets data _site/
       - name: Enviar para hastamarketing.com via SFTP
         if: env.SFTP_SERVER != ''
         uses: wlixcc/SFTP-Deploy-Action@v1.2.4
