@@ -449,7 +449,7 @@
     try { municipios(); } catch (e) { console.error(e); }
     aoVivo();
     bcbAoVivo(d);
-    if (window.parent !== window || /[?&]embed=1/.test(location.search)) document.documentElement.classList.add("embed");
+    if (window.parent !== window || /[?&]embed=1/.test(location.search)) { document.documentElement.classList.add("embed"); document.querySelector(".radar-cta a").href = "radar.html?embed=1"; }
     avisarAltura(); window.addEventListener("resize", avisarAltura); setInterval(avisarAltura, 1500);
   }
 
