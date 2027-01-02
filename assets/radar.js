@@ -192,7 +192,7 @@
         <div class="grade-2"><div class="cartao"><h3>O que mexe com a ação</h3><p class="sub">Efeito de uma alta típica do fator no mês, além do mercado</p>${a.sens.length ? tabela("Sensibilidade de " + esc(a.t), [["Fator"], ["Efeito", "num"]], a.sens.map(s => [esc(s[0]), pct(s[1])])) : '<p class="sub">Nenhum fator com relação estatística confiável.</p>'}</div>
           <div class="cartao"><h3>Fatos relevantes</h3><p class="sub">Últimos 60 dias</p>${a.fatos.length ? "<ul>" + a.fatos.map(x => `<li>${esc(x[0])}: <a href="${url(x[2])}" target="_blank" rel="noopener">${esc(x[1])}</a></li>`).join("") + "</ul>" : '<p class="sub">Nenhum.</p>'}</div></div>
         <div class="cartao"><h3>Resultado divulgado pela empresa</h3>${r ? `<p class="sub">${esc(r.referencia)}, entregue em ${dataBR(r.entrega)}</p><ul>${r.destaques.map(d => `<li>${esc(d)}</li>`).join("") || "<li>Nenhuma frase com números claros foi encontrada.</li>"}</ul>
-          ${Object.keys(r.temas).length ? `<details><summary>Ver por tema</summary>${Object.entries(r.temas).map(([k, v]) => `<p class="nota"><b>${esc(cap(k))}:</b> ${esc(v)}</p>`).join("")}</details>` : ""}<p><a href="${url(r.link)}" target="_blank" rel="noopener">Abrir documento na CVM</a></p>` : '<p class="sub">A empresa não entregou um documento legível à CVM. Os números acima vêm do balanço.</p>'}</div>`;
+          ${Object.keys(r.temas).length ? `<details><summary>Ver por tema</summary>${Object.entries(r.temas).map(([k, v]) => `<p class="nota"><b>${esc(cap(k))}:</b> ${esc(v)}</p>`).join("")}</details>` : ""}<p><a href="${url(r.link)}" target="_blank" rel="noopener">Abrir documento na CVM</a></p>` : '<p class="sub">Documento indisponível nesta atualização. A receita e o lucro acima vêm do balanço entregue à CVM.</p>'}</div>`;
       segmento("sel-ficha", PERIODOS, anosFicha, n => { anosFicha = +n; linha("g-preco", a.s.d, a.s.v, projecao(fim(a.s.d), a.fx), 2, anosFicha); });
       barras("g-rec", a.tri, a.rec); barras("g-luc", a.tri, a.luc);
       if (rolar) { $("empresa").scrollIntoView(); $("tit-ficha").focus({ preventScroll: true }); }
@@ -209,6 +209,7 @@
       notas: { ordem: "combinado", nota: "Notas de 0 a 100: posição da ação entre as demais hoje. Não é lista de compra: no teste, nenhuma nota previu com segurança quais ações renderiam mais. Valor: lucro e patrimônio em relação ao preço. Qualidade: retorno sobre patrimônio e pouca dívida. Crescimento: lucro e receita em 12 meses. Tendência: alta em 12 meses, sem o último mês. Baixo risco: pouca oscilação. P/L vazio indica prejuízo ou dado indisponível; P/L muito alto costuma indicar lucro próximo de zero.",
         cols: [["t", "Papel"], ["e", "Empresa"], ["combinado", "Nota geral", n0], ...CRITERIOS.slice(0, 5).map(c => [c[0], c[1], n0]), ["pl", "P/L", v => num(v, 1)], ["pvp", "P/VP", num]] }
     };
+    if (D.ac.every(a => a.peso == null)) { VISOES.mercado.cols.pop(); VISOES.mercado.ordem = "t"; } // B3 fora do ar na coleta
     const val = (a, k) => k in a ? a[k] : a.cr[k], limpo = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     let visao, ordem, dir, coluna;
     function desenhar() {
@@ -220,7 +221,7 @@
       $("tab-acoes").innerHTML = `<table class="tabela fixa"><thead><tr>${V.cols.map(c => `<th scope="col" class="${papel[c[0]] ? "" : "num"}${oculta(c)}"${ordem === c[0] ? ` aria-sort="${dir > 0 ? "ascending" : "descending"}"` : ""}><button type="button" data-k="${c[0]}">${c[1]}${ordem === c[0] ? (dir > 0 ? " ▴" : " ▾") : ""}</button></th>`).join("")}</tr></thead><tbody>${L.map(a => "<tr>" + V.cols.map(c => c[0] === "t" ? `<td><button type="button" class="link" data-t="${esc(a.t)}" aria-label="Abrir a ficha de ${esc(a.t)}">${esc(a.t)}</button></td>` : c[0] === "e" ? `<td>${esc(a.e)}</td>` : `<td class="num${oculta(c)}">${c[2](val(a, c[0]))}</td>`).join("") + "</tr>").join("") || `<tr><td colspan="${V.cols.length}">Nenhuma ação encontrada para esse código ou nome.</td></tr>`}</tbody></table>`;
       avisarAltura();
     }
-    segmento("sel-tab", [["mercado", "Preço e resultado"], ["notas", "Notas por critério"]], "mercado", v => { visao = v; ordem = VISOES[v].ordem; dir = -1; coluna = v === "mercado" ? "r12" : "combinado";
+    segmento("sel-tab", [["mercado", "Preço e resultado"], ["notas", "Notas por critério"]], "mercado", v => { visao = v; ordem = VISOES[v].ordem; dir = papel[ordem] ? 1 : -1; coluna = v === "mercado" ? "r12" : "combinado";
       $("sel-col").innerHTML = VISOES[v].cols.slice(2).map(c => `<option value="${c[0]}">${c[1]}</option>`).join(""); $("sel-col").value = coluna; desenhar(); });
     $("sel-col").onchange = e => { coluna = ordem = e.target.value; dir = coluna === "pl" || coluna === "pvp" ? 1 : -1; desenhar(); };
     $("tab-acoes").onclick = e => {
